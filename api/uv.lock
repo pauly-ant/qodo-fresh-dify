@@ -1752,7 +1752,7 @@ vdb = [
     { name = "mysql-connector-python", specifier = ">=9.3.0" },
     { name = "opensearch-py", specifier = "==2.4.0" },
     { name = "oracledb", specifier = "==3.3.0" },
-    { name = "pgvecto-rs", extras = ["sqlalchemy"], specifier = "~=0.2.1" },
+    { name = "pgvecto-rs", extras = ["sqlalchemy"], specifier = "~=0.2.2" },
     { name = "pgvector", specifier = "==0.2.5" },
     { name = "pymilvus", specifier = "~=2.5.0" },
     { name = "pymochow", specifier = "==2.2.9" },
